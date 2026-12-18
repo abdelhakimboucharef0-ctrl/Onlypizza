@@ -1,0 +1,6 @@
+{
+  "name": "Tony's New York Pizza",
+  "description": "Authentic New York-style pizzeria & Italian kitchen at 10511 Jones Rd #B, Houston, TX. View our menu, hours, and directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
